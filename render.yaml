@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: zyrex-op
+    runtime: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    disk:
+      name: zyrex-op-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: CONTACT_EMAIL
+        value: ashishsingh8055th@gmail.com
+      - key: MAX_VIDEO_MB
+        value: "500"

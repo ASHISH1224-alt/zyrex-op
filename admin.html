@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ZYREX OP Admin</title><link rel="stylesheet" href="/styles.css"><script src="/admin.js" defer></script></head>
+<body class="admin-body"><header class="topbar"><a class="brand" href="/"><img src="/assets/zyrex-op-logo.png" alt=""><span>ZYREX <b>OP</b></span></a><a class="button ghost" href="/">View website</a></header>
+<main class="admin-main"><p class="kicker">PRIVATE CONTROL PANEL</p><h1>ADMIN <em>DASHBOARD</em></h1>
+<section class="form-card admin-card" id="loginPanel"><h2>Admin Login</h2><form id="loginForm"><label>Admin password<input type="password" name="password" autocomplete="current-password" required></label><button class="button red submit">Login</button><p class="form-message" id="loginMessage"></p></form></section>
+<div id="dashboard" hidden>
+  <div class="admin-heading"><h2>Upload a video</h2><button class="button ghost" id="logoutButton">Logout</button></div>
+  <form id="uploadForm" class="form-card" enctype="multipart/form-data">
+    <label>Video title<input name="title" maxlength="100" placeholder="e.g. ScarFall ranked match highlights" required></label>
+    <label>Description<textarea name="description" maxlength="500" rows="3" placeholder="Write a short description"></textarea></label>
+    <label>Video file<input type="file" name="video" accept="video/mp4,video/webm,video/quicktime,video/ogg" required><small>Accepted: MP4, WebM, MOV, OGG. Maximum file size is set by the website administrator.</small></label>
+    <button class="button red submit">Upload video</button><p class="form-message" id="uploadMessage"></p>
+  </form>
+  <h2 class="admin-subtitle">Player registrations</h2><div id="registrations" class="table-wrap">Loading…</div>
+  <h2 class="admin-subtitle">Published videos</h2><div id="adminVideos" class="admin-video-list"></div>
+</div>
+</main><footer><small>ZYREX OP • Admin area</small></footer></body></html>

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Join the ZYREX OP gaming community. Register your player profile and watch gaming videos.">
+  <title>ZYREX OP — Play • Grind • Win</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#home"><img src="/assets/zyrex-op-logo.png" alt="ZYREX OP logo"><span>ZYREX <b>OP</b></span></a>
+  <button class="nav-toggle" id="navToggle" aria-label="Open menu">☰</button>
+  <nav id="nav"><a href="#home">Home</a><a href="#about">About</a><a href="#videos">Videos</a><a href="#register">Register</a><a href="#contact">Contact</a><a class="admin-link" href="/admin.html">Admin</a></nav>
+</header>
+<main>
+  <section class="hero" id="home">
+    <img class="banner" src="/assets/zyrex-op-banner.png" alt="ZYREX OP gaming banner">
+    <div class="hero-overlay"></div>
+    <div class="hero-copy"><p class="kicker">WELCOME TO THE BATTLE ZONE</p><h1>PLAY. <em>GRIND.</em><br>WIN.</h1>
+      <p>Gaming highlights, intense matches and a community built to play together. This is <strong>ZYREX OP</strong>.</p>
+      <div class="actions"><a class="button red" href="#register">Join the squad</a><a class="button ghost" href="https://youtube.com/@zyrex-op1?si=rL7lEBgQm9GmAx1j" target="_blank" rel="noopener">▶ YouTube channel</a></div>
+    </div>
+  </section>
+  <section class="section about" id="about"><p class="kicker">THE COMMUNITY</p><h2>WELCOME TO <em>ZYREX OP</em></h2>
+    <p class="intro">Register your player details, choose your game and become part of the ZYREX OP gaming community. Watch the latest videos and follow our journey.</p>
+    <div class="pill-row"><span>SCARFALL</span><span>PUBG</span><span>FREE FIRE</span><span>PLAY • GRIND • WIN</span></div>
+  </section>
+  <section class="section video-section" id="videos"><p class="kicker">LATEST GAMEPLAY</p><h2>VIDEO <em>ARENA</em></h2>
+    <p class="intro">Gameplay videos uploaded by the ZYREX OP team appear here.</p>
+    <div class="video-grid" id="videoGrid"><p class="muted">Loading videos…</p></div>
+  </section>
+  <section class="section register-section" id="register"><p class="kicker">BECOME A PART OF THE TEAM</p><h2>PLAYER <em>REGISTRATION</em></h2>
+    <p class="intro">Fill in your player details below. Your email and UID are kept private and are only visible to the site administrator.</p>
+    <form id="registerForm" class="form-card">
+      <div class="fields">
+        <label>Real Name<input name="realName" maxlength="80" autocomplete="name" placeholder="Enter your real name" required></label>
+        <label>Game Name<input name="gameName" maxlength="40" placeholder="Your in-game name" required></label>
+        <label>Game UID<input name="gameUid" maxlength="60" placeholder="Enter your player UID" required></label>
+        <label>Select Game<select name="game" required><option value="">Choose your game</option><option>PUBG</option><option>Free Fire</option><option>ScarFall</option></select></label>
+        <label class="wide">Email Address<input name="email" type="email" maxlength="120" autocomplete="email" placeholder="you@example.com" required></label>
+      </div>
+      <label class="consent"><input type="checkbox" required> I confirm these details are correct and agree to submit them for ZYREX OP player registration.</label>
+      <button class="button red submit" type="submit">Register Now <span>↗</span></button>
+      <p class="form-message" id="registerMessage" role="status"></p>
+    </form>
+  </section>
+  <section class="section contact" id="contact"><p class="kicker">STAY CONNECTED</p><h2>JOIN THE <em>ZYREX ARMY</em></h2>
+    <div class="contact-grid">
+      <a href="mailto:ashishsingh8055th@gmail.com"><small>EMAIL</small><b>ashishsingh8055th@gmail.com</b></a>
+      <a href="https://www.instagram.com/zyrex_op_?hvrq=dWdxaGZvZndqNTRr" target="_blank" rel="noopener"><small>INSTAGRAM</small><b>@zyrex_op_</b></a>
+      <a href="https://youtube.com/@zyrex-op1?si=rL7lEBgQm9GmAx1j" target="_blank" rel="noopener"><small>YOUTUBE</small><b>@zyrex-op1</b></a>
+      <a href="tel:9335079552"><small>PHONE</small><b>9335079552</b></a>
+    </div>
+  </section>
+</main>
+<footer><a class="footer-brand" href="#home">ZYREX <em>OP</em></a><p>PLAY • GRIND • WIN</p><small>© <span id="year"></span> ZYREX OP. All rights reserved.</small></footer>
+</body></html>
